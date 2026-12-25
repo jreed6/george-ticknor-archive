@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Pennyworth of Time | The George Ticknor Archive</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="data.js"></script>
+  <script defer src="archive.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="masthead" id="top">
+    <div class="site-width masthead-inner">
+      <a class="wordmark" href="#top">
+        <span class="monogram" aria-hidden="true">T</span>
+        <span>The George Ticknor Archive<small>Curated by David Reed &amp; Family</small></span>
+      </a>
+      <nav aria-label="Archive">
+        <a href="#timeline">Timeline</a>
+        <a href="#places">Places</a>
+        <a href="#family">Family</a>
+        <a href="#stories">Stories</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="site-width hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow hero-eyebrow">George Havens Ticknor <span aria-hidden="true">·</span> 1915–2003</p>
+          <h1 id="hero-title">Pennyworth<br><em>of Time</em></h1>
+          <p class="hero-intro">Follow George’s life through his own stories, family photographs, and the places he called home.</p>
+          <div class="hero-actions">
+            <a class="button button-gold" href="#timeline">Explore his life <span aria-hidden="true">↓</span></a>
+            <a class="hero-link" href="#stories">Browse the stories <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <figure class="hero-photo">
+          <div class="photo-mat">
+            <img src="img/86.jpg" alt="A young George Ticknor standing with one foot on the bumper of a car">
+            <figcaption><span>George Ticknor</span><a class="photo-source" data-source-doc="24" data-source-page="1" aria-label="Open the source for the portrait of George Ticknor">View in collection ↗</a></figcaption>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <div class="edition-strip">
+      <div class="site-width edition-inner">
+        <span><strong id="edition-story-count">127</strong> titled pieces</span>
+        <span><strong id="edition-doc-count">43</strong> source PDFs</span>
+        <a href="#about">About the archive <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+
+    <noscript><p class="site-width notice">Enable JavaScript to browse the timeline, photographs, and story catalog.</p></noscript>
+    <p id="data-warning" class="site-width notice" hidden>The archive data could not be loaded. Open this page from the original folder with its accompanying files.</p>
+
+    <section id="timeline" class="section timeline-section" aria-labelledby="timeline-heading">
+      <div class="site-width">
+        <div class="section-head timeline-head">
+          <div>
+            <p class="eyebrow">The chronology</p>
+            <h2 id="timeline-heading" tabindex="-1">A life in time</h2>
+          </div>
+          <p>Trace George’s homes, travels, work and family. Open any entry’s evidence to read the excerpt in its original PDF.</p>
+        </div>
+        <div class="timeline-controls">
+          <div class="chip-row" id="kind-filters" role="group" aria-label="Timeline categories"></div>
+          <div class="filter-fields">
+            <label class="field field-wide"><span>Search timeline</span><input id="event-search" type="search" placeholder="Name, place, or event"></label>
+            <label class="field"><span>Place</span><select id="event-place"><option value="">All places</option></select></label>
+            <label class="field"><span>Evidence</span><select id="event-confidence"><option value="">All evidence</option></select></label>
+          </div>
+        </div>
+        <div class="timeline-layout">
+          <aside class="decade-rail" aria-label="Timeline periods">
+            <h3>Browse by decade</h3>
+            <div id="decade-filters" role="group" aria-label="Filter by decade"></div>
+          </aside>
+          <div>
+            <div class="result-line">
+              <p id="event-count" role="status"></p>
+              <button id="event-reset" class="text-button" type="button" hidden>Clear filters</button>
+            </div>
+            <div id="timeline-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="places" class="section places-section" aria-labelledby="places-heading">
+      <div class="site-width">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Geography</p>
+            <h2 id="places-heading">Places in the stories</h2>
+          </div>
+          <p>Browse the places named in the chronology. Each entry shows how that place figures in George’s life.</p>
+        </div>
+        <div class="places-layout">
+          <figure class="places-photo">
+            <img loading="lazy" src="img/78.jpg" alt="George looking down at South Creek while standing on a piling at Sinclair Dock">
+            <figcaption>George at Sinclair Dock, South Creek, Aurora <a class="photo-source" data-source-doc="22" data-source-page="1" aria-label="Open the source for the Sinclair Dock photograph">View in collection ↗</a></figcaption>
+          </figure>
+          <div>
+            <label class="field places-search"><span>Find a place</span><input id="place-search" type="search" placeholder="Search place names"></label>
+            <div id="places-list" class="places-list"></div>
+            <button id="show-places" class="text-button places-more" type="button" hidden>Show all places ↓</button>
+          </div>
+        </div>
+        <div class="home-sequence" aria-labelledby="homes-heading">
+          <h3 id="homes-heading">Homes across the years</h3>
+          <p>Childhood moves appear in scattered recollections, so their full order and dates remain uncertain. Later sources also leave gaps. Each card opens the evidence for one place and period.</p>
+          <div id="home-sequence"></div>
+          <a class="primary-source-link" data-source-doc="6" data-source-page="5">Open Uncle Gary’s plan of Pop’s house ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="family" class="section family-section" aria-labelledby="family-heading">
+      <div class="site-width">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Family photographs</p>
+            <h2 id="family-heading">George &amp; his family</h2>
+          </div>
+          <button id="family-events" class="button button-outline" type="button">View family events <span aria-hidden="true">↗</span></button>
+        </div>
+        <div id="photo-grid" class="photo-grid"></div>
+        <a class="primary-source-link" data-source-doc="5" data-source-page="2">Open William Ormsby Ticknor’s family tree ↗</a>
+      </div>
+    </section>
+
+    <section id="stories" class="section stories-section" aria-labelledby="stories-heading">
+      <div class="site-width">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">The George Ticknor Archive</p>
+            <h2 id="stories-heading">Story catalog</h2>
+          </div>
+          <p>Search titles or transcribed text, then open the first page of any story, poem or diary piece in the scanned collection.</p>
+        </div>
+        <div class="catalog-filter filter-fields">
+          <label class="field field-wide"><span>Search the catalog</span><input id="story-search" type="search" placeholder="Title, name, place, or phrase"></label>
+          <label class="field"><span>Chapter</span><select id="story-chapter"><option value="">All chapters</option></select></label>
+        </div>
+        <div class="result-line">
+          <p id="story-count" role="status"></p>
+          <button id="story-reset" class="text-button" type="button" hidden>Clear filters</button>
+        </div>
+        <div id="story-list"></div>
+        <button id="story-more" class="button button-outline" type="button" hidden>Show more pieces <span aria-hidden="true">↓</span></button>
+        <details class="document-list">
+          <summary>Browse the source PDFs by filename</summary>
+          <ol id="documents"></ol>
+        </details>
+      </div>
+    </section>
+
+    <section id="about" class="section about-section" aria-labelledby="about-heading">
+      <div class="site-width about-grid">
+        <div>
+          <p class="eyebrow">About the collection</p>
+          <h2 id="about-heading">Curated by David Reed &amp; Family</h2>
+          <p>As George Ticknor tells it, Neva was to blame. She spotted a notice for a writers’ workshop at the Forest Glen Senior Citizens Center, went along with him one Tuesday morning and made sure he brought a story. Everyone clapped after each reading. That was one of Joy Wagner’s rules.</p>
+          <p>George had written a few stories by then. With Joy and Neva cheering him on, he tried his hand at fiction and traded his typewriter for a computer. He once worried he’d run out of stories to read to the group. By the time he wrote <a data-source-doc="11" data-source-page="6"><cite>The Writer’s Work Shop</cite></a>, he was averaging two a week.</p>
+          <p>Years later, George’s grandsons David Reed and Patrick Reed gathered his stories from old computers, files and stacks of paper. The stories came in no particular order, so David chose the order you see here. He added pictures, family details and commentary, and worked with MaryLynn Reed to digitize the collection.</p>
+          <p>George’s great-grandson Jacob Reed contributed some of the artwork, helped back up and archive the files, and built this website so you can follow George from one story to the next.</p>
+          <p>David is still sharing the collection in installments. More stories will appear here as they arrive.</p>
+        </div>
+        <div class="reading-notes">
+          <h3>Reading the evidence</h3>
+          <dl>
+            <div><dt>Stated</dt><dd>Directly stated in the cited source.</dd></div>
+            <div><dt>Inferred</dt><dd>Approximate or reconstructed from clues in the sources.</dd></div>
+            <div><dt>Family testimony</dt><dd>Information supplied by family members.</dd></div>
+            <div><dt>Editorial</dt><dd>Information from an editorial addition or note in the collection.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="site-width footer-inner">
+      <div><span class="footer-title">Pennyworth of Time</span><small>The George Ticknor Archive</small></div>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+  <dialog id="photo-dialog" aria-labelledby="photo-dialog-title">
+    <div class="dialog-head">
+      <h2 id="photo-dialog-title"></h2>
+      <button class="dialog-close" type="button" aria-label="Close photograph">×</button>
+    </div>
+    <img id="dialog-image" alt="">
+    <div id="dialog-source"></div>
+  </dialog>
+</body>
+</html>
