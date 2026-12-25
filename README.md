@@ -14,4 +14,8 @@ Download the repository ZIP, extract it, and open `index.html` in a browser. Kee
 
 The timeline distinguishes George’s accounts, editorial notes, family testimony, and inferred dates. Check the linked PDF for the original wording and layout. The searchable text may contain transcription errors.
 
-The stories, photographs, and illustrations retain their original credits and rights.
+## Copyright
+
+George Havens Ticknor’s writings © 2012 The Estate of George Havens Ticknor. All rights reserved.
+
+Public access does not grant permission to republish these works. Third-party materials retain their original rights and credits.
